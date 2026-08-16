@@ -4,8 +4,6 @@
 
 I design and build scalable customer service platforms, integrations, and AI-powered automation using the full Zendesk development ecosystem.
 
-Currently working as a **Zendesk Implementation Consultant**, helping companies architect and deploy end-to-end CX solutions — from platform setup and AI Agents to custom integrations and bot orchestration.
-
 ---
 
 ### 🔧 What I Work With
