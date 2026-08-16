@@ -1,6 +1,6 @@
 # Hey, I'm [Renan Sanchez] 👋
 
-**Zendesk Solution Architect & Implementation Consultant**
+**Zendesk Solution Architect & SWE**
 
 I design and build scalable customer service platforms, integrations, and AI-powered automation using the full Zendesk development ecosystem.
 
