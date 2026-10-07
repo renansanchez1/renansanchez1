@@ -1,4 +1,4 @@
-# Hey, I'm [Renan Sanchez] 👋
+# Hey, I'm Renan Sanchez 👋
 
 **Zendesk Solution Architect & SWE**
 
